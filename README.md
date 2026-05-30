@@ -1,5 +1,5 @@
-# Khởi động backend bằng lệnh
-# mvn spring-boot:run
+# Khởi động backend
+Sử dụng lệnh mvn spring-boot:run
 
 # API Quản Lý Sản Phẩm
 
